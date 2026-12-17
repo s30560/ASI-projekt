@@ -1,0 +1,11 @@
+*
+
+!constraints.txt
+!project.yaml
+!requirements/
+!src/
+!data/06_models/package/
+
+**/__pycache__/
+**/*.pyc
+**/*.egg-info/
